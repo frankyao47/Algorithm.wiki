@@ -1,3 +1,5 @@
+[《深度探索c对象模型》笔记汇总](http://www.roading.org/develop/cpp/%E3%80%8A%E6%B7%B1%E5%BA%A6%E6%8E%A2%E7%B4%A2c%E5%AF%B9%E8%B1%A1%E6%A8%A1%E5%9E%8B%E3%80%8B%E7%AC%94%E8%AE%B0%E6%B1%87%E6%80%BB.html)
+
 ##1. 关于对象
 ###C++封装后的布局成本
 * 额外负担来源：virtual function & virtual base class
@@ -45,7 +47,6 @@
 * 无多态：考虑alignment，继承时基类数据结果以4字节补齐（保证指针转换时不会出错）
 * 有多态：virtual table，constructor加强（virtual table改变），加强destructor，virtual函数调用开销增加
     * 重载需保证参数绝对相同（base到derived的变化也是不允许的）
-    * vptr位置：放在对象头部（指针类型转换自然多态被打破，需要编译器介入转换）
 * 多重继承：
     * base指针指向derived对象
     * 虚拟继承：菱形继承（base对象在derived对象中只存储一次）
