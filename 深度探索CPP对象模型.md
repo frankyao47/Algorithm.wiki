@@ -62,4 +62,6 @@
 
 ### virtual member functions
 1. 实现模型：class中有virtual table，指向virtual functions的地址，对象中有vptr，指向virtual table的地址
-2. di
+2. virtual table：v[0]：对象类型信息，v[1]开始：virtual functions
+3. 多重继承：derived对象中包含多个virtual tables
+4. 虚拟继承：
