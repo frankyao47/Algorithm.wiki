@@ -55,3 +55,11 @@
     * 指向data member的指针不会降低效率
 
 ##4. Function语意学
+### 调用方式
+1. nonstatic member functions：
+2. virtual member functions：
+3. static member functions：
+
+### virtual member functions
+1. 实现模型：class中有virtual table，指向virtual functions的地址，对象中有vptr，指向virtual table的地址
+2. di
