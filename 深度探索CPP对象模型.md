@@ -27,13 +27,27 @@
     1. struct与class：存取级别struct默认public，class默认private
 * inline function：类定义时申明的函数为inline函数
 
-##2. 构造函数语义学
+##2. 构造函数语意学
 ### TODO
 
-##3. Data语义学
+##3. Data语意学
 ###对象 data member
 * 影响因素：用以支持virtual特性额外增加的data members（**vptr**），alignment开销
 * data members排列：同一个access section中遵照申明顺序，不同access section中依赖编译器实现
 * data member存取开销
     * static data member：存取不通过对象，多重继承名称冲突，编译器对每个data member独立编码
     * nonstatic data member：存于对象中，通过对象explicit或implicit（this指针的省略）存取，存取时加上offset
+* 继承与data member
+    * 无多态：考虑alignment，继承时基类数据结果以4字节补齐（保证指针转换时不会出错）
+    * 有多态：virtual table，constructor加强（virtual table改变），加强destructor，virtual函数调用开销增加
+        * 重载需保证参数绝对相同（base到derived的变化也是不允许的）
+        * vptr位置：放在对象头部（指针类型转换自然多态被打破，需要编译器介入转换）
+    * 多重继承：
+        * base指针指向derived对象
+    * 虚拟继承：菱形继承（base对象在derived对象中只存储一次）
+* 对象成员的效率（测试&结论）
+    * 封装不会带来执行期的效率成本
+    * 单一继承不会降低效率，虚拟继承会降低效率（层次越高，效率越低，原因：间接存取）
+    * 指向data member的指针不会降低效率
+
+#4. Function语意学
