@@ -8,5 +8,7 @@
     * [加速npm](https://cnodejs.org/topic/5338c5db7cbade005b023c98)：`npm --registry=https://registry.npm.taobao.org install express`
     * 查看当前目录安装包： `npm list`
 
-## express框架
-* 
+## 常用包
+* express
+* superagent： node版requests(Python)
+* cheerio： node版jQuery
