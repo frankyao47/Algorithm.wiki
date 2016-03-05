@@ -8,6 +8,7 @@
 * 运行docker： docker run -it _IMAGE_NAME_ _SHELL_CMD_
 * 查看运行容器： docker ps -a
 * 将容器转化为镜像：docker commit -m "_COMMENT_" -a "_USER_" _IMAGE_ID_ _NEW_IMAGE_NAME_
+* 删除所有docker容器： docker rm \`docker ps -aq\`
 
 ## Docker run参数
 * -it： 打开终端界面交互
