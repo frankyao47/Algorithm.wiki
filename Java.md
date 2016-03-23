@@ -24,3 +24,9 @@ n: not accessible
 * JAVA类型转换
     * 显式转换: 缩小转换
     * 隐式转换: 放大转换
+
+* Constructor & finalize
+    * 默认Constructor
+    * this(对象指针, 只能在方法内使用, 构造函数中用于调用其它constructor, 必须为第一句且只出现一次), super
+    * finalize用于执行对象被销毁前需要做的事
+    * Java类中的基本类型都会被默认初始化(也可以在定义时直接赋初值, C++不行)
