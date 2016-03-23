@@ -20,3 +20,7 @@ n: not accessible
 
 * JAVA多态存储区
 ![Java存储区](http://images0.cnblogs.com/blog2015/471788/201507/082300018463120.png)
+
+* JAVA类型转换
+    * 显式转换: 缩小转换
+    * 隐式转换: 放大转换
